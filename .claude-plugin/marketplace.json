@@ -1,0 +1,20 @@
+{
+  "name": "mattpocock-skills",
+  "description": "Marketplace for Matt Pocock's agent skills for real engineering",
+  "owner": {
+    "name": "Matt Pocock",
+    "email": "mattpocockvoice@gmail.com"
+  },
+  "plugins": [
+    {
+      "name": "mattpocock-skills",
+      "description": "Matt Pocock's agent skills for real engineering - not vibe coding. Small, composable, model-agnostic skills for grilling, triage, TDD, and more.",
+      "version": "1.0.1",
+      "source": "./",
+      "author": {
+        "name": "Matt Pocock",
+        "email": "mattpocockvoice@gmail.com"
+      }
+    }
+  ]
+}
